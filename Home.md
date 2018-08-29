@@ -6,8 +6,6 @@ This wiki provide informations about the board game Half-Alone
 
 # Categories
 - [Monsters](Monsters)
-- [[Monsters]]
-- [Monsters]
     - Monsters are player controlled creature, their sole objective is killing, and they do it very well.
 - [Jobs](Jobs)
     - All players (except the monster) have a job modifying their default capabilities

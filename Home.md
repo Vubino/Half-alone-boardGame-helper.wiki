@@ -10,6 +10,18 @@ This wiki provide informations about the board game Half-Alone
 - [Jobs](Jobs)
     - All players (except the monster) have a job modifying their default capabilities
 
+{{{{{{ blue-modern
+    alice->bob: Test
+    bob->alice: Test response
+}}}}}}
 
-<<AllPages()>>
-<<GlobalTOC()>>
+[[include:Monsters]]
+
+Inline math:
+
+\\\(2^2\\\)
+
+Display math:
+
+$$2^2$$
+\\\[2^2\\\]

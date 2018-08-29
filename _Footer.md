@@ -1,3 +1,1 @@
-- [Monsters](Monsters)
-    - [Lizard man](LizardMan)
-- [Jobs](Jobs)
+- [Lizard man](LizardMan)

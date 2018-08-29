@@ -9,6 +9,7 @@ $$C'est\ lui\ ou\ vous.$$
 ## Les règles
 ### La carte
 la taille de la map depend du nombre de survivant
+
 | nb de survivant | taille     | nombre de cases | difference |
 | --------------- | ---------- | --------------- | ---------- |
 | 1               | $6\times6$ | 36              |            |
